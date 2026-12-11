@@ -1,14 +1,16 @@
 # Free Claude Marketing Skills for Claude Code
 
-**16 free Claude marketing skills for Claude Code**, covering SEO, keyword research, content strategy, CRO, landing pages, web design, short-form video, social captions, software buying research, and the quality gates that catch AI slop before it ships.
+**16 free Claude Code skills for marketers**, built around SEO workflows and quality gates that catch AI slop before it ships. They cover keyword research, content strategy, CRO, landing pages, web design, short-form video, social captions and software buying research.
 
-Every skill is one folder with a `SKILL.md` file inside. No build step, no vendor lock-in, and only one skill needs a third-party account to work. They follow the [Agent Skills format](https://code.claude.com/docs/en/skills) and were built and tested in Claude Code.
+Every skill is one folder with a `SKILL.md` file inside, plus a short README with an example prompt and what you get back. There's no build step, and only one skill needs a third-party account to work. They follow the [Agent Skills format](https://code.claude.com/docs/en/skills) and were built and tested in Claude Code.
 
 Built by [Ryan Doser](https://ryandoser.com), an AI-first marketer who runs SEO and content for real clients. These are public versions of skills from that workflow, with placeholders where your own brand details go.
 
+*Last updated: December 2026.*
+
 ## At a glance
 
-| | |
+| Detail | Answer |
 |---|---|
 | Skills | 16 (SEO, content, CRO, social, video, web design, software research, quality gates) |
 | Cost | Free, MIT license (`skill-creator` keeps Anthropic's Apache 2.0 license) |
@@ -52,39 +54,61 @@ Install `anti-slop`, paste in any AI-written paragraph, and say:
 
 > Run anti-slop on this.
 
-You get back every flagged word and structural tell, plus a clean rewrite. That is the shortest path to understanding what a skill actually is.
+You get back every flagged word and structural tell, plus a clean rewrite.
+
+## Pick a skill by job
+
+| If you want to... | Use |
+|---|---|
+| Strip AI-sounding words and patterns out of a draft | [`anti-slop`](anti-slop/) |
+| Check that your blog posts don't look mass-produced | [`anti-spam`](anti-spam/) |
+| Turn a keyword export into a short target list | [`keyword-research`](keyword-research/) |
+| Decide what to publish next | [`seo-content-strategy`](seo-content-strategy/) |
+| Write a "best X" or "X alternatives" post | [`listicle-blog-post-writer`](listicle-blog-post-writer/) |
+| Find out why a landing page isn't converting | [`cro-audit`](cro-audit/) |
+| Build a landing page or a full site design | [`landing-page-designer`](landing-page-designer/), [`web-designer`](web-designer/) |
+| Write Reels, Shorts and TikTok scripts | [`short-form-video-scripts`](short-form-video-scripts/) |
+| Caption one video for every platform | [`social-media-manager`](social-media-manager/) |
+| Check if a software deal is worth it | [`software-deal-checker`](software-deal-checker/) |
+| Pull a LinkedIn profile's posts into a CSV | [`linkedin-profile-scraper`](linkedin-profile-scraper/) |
+| Make Claude stop guessing and stay in scope | [`careful-marketer`](careful-marketer/) |
+| Connect Claude Code to Notion, GitHub, Slack or a database | [`setting-up-mcps`](setting-up-mcps/) |
+| Build your own skill | [`skill-creator`](skill-creator/) |
+| Have your skills get better from real use | [`skill-auto-improve`](skill-auto-improve/) |
 
 ## What's inside
 
 | Skill | Category | What it does |
 |---|---|---|
-| [`keyword-research`](keyword-research/) | SEO | Turns a raw keyword dump into a filtered, scored, prioritized list. Relevance filtering, intent classification, a three-level competition model (domain, page and brand), and sprint discipline so you get 25-50 real targets instead of 500. Written for the DataForSEO MCP. |
+| [`keyword-research`](keyword-research/) | SEO | Turns a raw keyword dump into a filtered, scored, prioritized list. Relevance filtering, intent classification, a three-level competition model (domain, page and brand), and a cap of 25-50 real targets instead of 500. Written for the DataForSEO MCP. |
 | [`seo-content-strategy`](seo-content-strategy/) | SEO | Builds a prioritized content plan for any site. Scores topics by intent and conversion probability, maps clusters, and tells you what to publish next. Bottom-funnel first. |
 | [`listicle-blog-post-writer`](listicle-blog-post-writer/) | SEO | Writes "best of" roundups and alternatives posts. Per-item cards, at-a-glance tables, and anti-templating guardrails drawn from the analysis of ClickUp's blog traffic collapse. |
 | [`anti-slop`](anti-slop/) | Quality gate | Catches AI-generated fluff at the sentence level. Banned word lists, structural red flags and rewrite patterns. |
-| [`anti-spam`](anti-spam/) | Quality gate | Checks a draft against your *existing* posts for scaled-content warning signs: duplicated skeletons, repeated heading templates, publish bursts, uniform commercial footprints. Six pass/fail gates, with thresholds I use as an editorial rule of thumb. |
+| [`anti-spam`](anti-spam/) | Quality gate | Checks a draft against your *existing* posts for scaled-content warning signs: duplicated skeletons, repeated heading templates, publish bursts, the same sales pitch on every post. Six pass/fail gates, with thresholds I use as an editorial rule of thumb. |
 | [`cro-audit`](cro-audit/) | Quality gate | A 25-point conversion audit for any landing page, sales page, form or pricing page. Works as an audit on a live page or a pre-ship gate on a new one, with five non-negotiables that block shipping. |
-| [`careful-marketer`](careful-marketer/) | Quality gate | An operating mindset, not a task. Makes the agent ground in real data before writing, verify claims before citing them, stay in scope, and stop to ask instead of guessing. |
+| [`careful-marketer`](careful-marketer/) | Quality gate | Sets how the agent works for a whole session. Makes it check real data before writing, verify claims before citing them, stay in scope, and stop to ask instead of guessing. |
 | [`short-form-video-scripts`](short-form-video-scripts/) | Video and social | Reels, Shorts and TikTok scripts on a Hook, Truth, Do This Instead, CTA structure, plus matching captions. |
 | [`social-media-manager`](social-media-manager/) | Video and social | Turns one video or image into captions for YouTube, TikTok, Instagram, Threads, LinkedIn, X, Facebook and Pinterest, trimmed to each platform's character limit. Copy them into any scheduler, or chain it to one that has an MCP or API. |
 | [`linkedin-profile-scraper`](linkedin-profile-scraper/) | Video and social | Pulls a public LinkedIn profile's posts via Apify and exports a clean CSV with engagement scoring. Requires an Apify token. |
 | [`landing-page-designer`](landing-page-designer/) | Build and ship | Builds a focused single-page landing page in deployable HTML/CSS, built around one goal per page. |
 | [`web-designer`](web-designer/) | Build and ship | Builds distinctive frontend interfaces that avoid the generic AI look. Includes the "4 unique takes" approach, framework choices and static deployment. |
 | [`skill-creator`](skill-creator/) | Meta | The skill that writes other skills. Describe what you want and it builds a properly structured `SKILL.md`. Start here if you want your own. |
-| [`software-deal-checker`](software-deal-checker/) | Research | Checks whether a software deal or plan is worth it before you pay. Works out the real 24-month cost, what it renews at and how to cancel, says "not stated" instead of guessing, compares tools on true cost, audits your current subscriptions, and gives you scheduled tasks for an AI assistant to watch prices and remind you before a renewal. Works for Black Friday and any other week. |
+| [`software-deal-checker`](software-deal-checker/) | Research | Checks whether a software deal or plan is worth it before you pay. Works out the real 24-month cost, the renewal price and the cancel terms, and says "not stated" instead of guessing. Also compares tools, audits your subscriptions and sets up renewal reminders. |
 | [`setting-up-mcps`](setting-up-mcps/) | Meta | Walks you through connecting Claude Code to outside tools via MCP (GitHub, Notion, Sheets, Slack, databases) and debugs the connection when it breaks. |
-| [`skill-auto-improve`](skill-auto-improve/) | Meta | Runs in the background, grades other skills' output against their own rules, and after 3+ similar failures proposes a one-line fix to that skill, applied only when you say yes. Your usage becomes the test suite. |
+| [`skill-auto-improve`](skill-auto-improve/) | Meta | Runs in the background and grades your other skills' output against their own rules. After 3+ similar failures, it proposes a one-line fix and applies it only when you say yes. |
 
 ## Why these are different
 
+If you want the biggest library, start with Corey Haines' [marketingskills](https://github.com/coreyhaines31/marketingskills). This repo is smaller on purpose: 16 standalone skills, heavy on SEO workflows and on quality gates that check AI output before it ships. The two work fine side by side.
+
 These carry operating rules from shipping client work:
 
-- **`anti-spam`** checks a new draft against your *existing* posts, at the cluster level, so you catch template patterns across a whole site, not just in one draft.
-- **`keyword-research`** treats a zero-volume result as a reason to check other demand signals, not a verdict, and separates domain, page and **brand** competition. Brand strength matters a lot for AI visibility.
+- **`anti-spam`** checks a new draft against your *existing* posts, at the cluster level, so you catch template patterns across a whole site.
+- **`keyword-research`** treats a zero-volume result as a reason to check other demand signals, and separates domain, page and **brand** competition. Brand strength matters a lot for AI visibility.
 - **`listicle-blog-post-writer`** encodes the guardrails from ClickUp's traffic collapse so your roundups don't read as templated.
-- **`cro-audit`** is a pass/fail scorecard, so it works as a gate you run before shipping, not just an opinion.
+- **`cro-audit`** is a pass/fail scorecard, so it works as a gate you run before shipping.
 
-Skills are just markdown. When Claude gets something wrong, you open the file and fix the rule, and the same mistake gets much rarer. That feedback loop is the whole reason the format is worth learning.
+Skills are just markdown. When Claude gets something wrong, you open the file and fix the rule, and the same mistake gets much rarer.
 
 ## What each one needs from you
 
@@ -100,7 +124,7 @@ Most run as-is. Three touch a paid service, and only one of those requires it:
 
 ### What are Claude marketing skills?
 
-Claude marketing skills are markdown files that give Claude specialized marketing knowledge and workflows. Each skill is a folder containing a `SKILL.md` with YAML frontmatter describing when to use it. When a request matches that description, Claude loads the file and follows its rules. Unlike a prompt you paste in, Claude finds and loads a skill on its own when your request matches its description.
+Claude marketing skills are markdown files that give Claude specialized marketing knowledge and workflows. Each skill is a folder containing a `SKILL.md` with YAML frontmatter describing when to use it. When a request fits that description, Claude loads the file and follows its rules. Unlike a prompt you paste in, you don't have to remember to use it: Claude picks the skill up on its own.
 
 ### Are these Claude skills free?
 
@@ -128,34 +152,45 @@ Yes. MIT licensed, so you can use them commercially, modify them and ship them i
 
 ### What are the best GitHub repos for marketing besides this one?
 
-Corey Haines' [marketingskills](https://github.com/coreyhaines31/marketingskills) is the biggest marketing library on my list, and Anthropic's [skills repo](https://github.com/anthropics/skills) has frontend-design and the document skills. I ranked ten, with costs and setup effort for each, in my list of the [best GitHub repos for marketing](https://ryandoser.com/best-github-repos-for-marketing/) (this repo is #3 there, so read that ranking knowing it's mine).
+Corey Haines' [marketingskills](https://github.com/coreyhaines31/marketingskills) is the biggest marketing library on my list, and Anthropic's [skills repo](https://github.com/anthropics/skills) has frontend-design and the document skills. I compared nine, with costs and setup effort for each, in my list of the [best GitHub repos for marketing](https://ryandoser.com/best-github-repos-for-marketing/). This repo sits outside that ranking because it's mine.
 
 ## Learn more
 
 - [How to use GitHub as a non-coder](https://ryandoser.com/how-to-use-github/)
 - [How to create Claude skills](https://ryandoser.com/claude-skills/)
 - [7 best free Claude skill repos on GitHub](https://ryandoser.com/best-free-claude-skill-repos/)
+- [Free vs paid Claude skills: which should you build?](https://ryandoser.com/free-vs-paid-claude-skills/)
+- [How to use Claude Code for marketing](https://ryandoser.com/claude-code-for-marketing/)
+- [Claude skills for SEO](https://ryandoser.com/claude-skills-for-seo/)
 
-## Want more?
+## The full Claude Skills Stack
 
 These sixteen are the ones I give away.
 
 The full library is **[the Claude Skills Stack](https://skills.ryandoser.com)**: 60+ skills, one-time price, lifetime updates. What is in there and deliberately not here:
 
-- **YouTube SEO Packaging**: title formulas, thumbnail text strategy, title-thumbnail pairing, first-10-second hooks, description templates, tags and timestamps. The packaging system from a 40K-subscriber channel.
-- **YouTube Thumbnail Designer** and **Infographic Generator**: the image pipelines, not just the copy
+- **YouTube SEO Packaging**: title formulas, thumbnail text strategy, title-thumbnail pairing, first-10-second hooks, description templates, tags and timestamps. The packaging system from a 42K+ subscriber channel.
+- **YouTube Thumbnail Designer** and **Infographic Generator**: the full image pipelines
 - **Local SEO Strategist**: Google Business Profile, the map pack, review velocity
 - **Email Newsletter Writer**, **Email Sequence Builder**, **Lead Magnet Creator**
 - **GEO / AI Search Optimizer**, **Internal Linking Architect**, **Comparison Writer**
 - **Paid Ads**, **Personal Brand Website**, **Brand Kit Builder**
 - Plus the setup video, a Start Here guide, and my personal `AGENTS.md`
 
-I'm [Ryan Doser](https://ryandoser.com). I make AI and marketing videos on [YouTube](https://youtube.com/@RyanDoserAI).
+## About the author
+
+[Ryan Doser](https://ryandoser.com) is an AI-first marketer who runs a solo marketing agency on the AI systems he teaches. He makes AI and marketing tutorials for 42K+ subscribers on [YouTube](https://www.youtube.com/@RyanDoserAI) and writes a weekly AI marketing newsletter sent to 10,000+ subscribers. Services, prices and profiles are on his [facts page](https://ryandoser.com/facts/).
+
+- Website: [ryandoser.com](https://ryandoser.com)
+- YouTube: [@RyanDoserAI](https://www.youtube.com/@RyanDoserAI)
+- LinkedIn: [Ryan Doser](https://www.linkedin.com/in/ryan-doser-ai-marketing/)
+- X: [@ryan_doser13](https://x.com/ryan_doser13)
+- Free guide: [AI Marketing Guide](https://ryandoser.com/ai-marketing-guide/)
 
 Found a bug or want a skill improved? [Open an issue](https://github.com/rdoser13/free-claude-skills/issues).
 
 ## License
 
-MIT. Use them commercially, modify them, ship them in your own products. Keep the license notice. Credit is appreciated, not required.
+MIT. Use them commercially, modify them, ship them in your own products. Keep the license notice. Credit is welcome but optional.
 
 One exception: **`skill-creator`** is derived from [Anthropic's skill-creator](https://github.com/anthropics/skills) and remains under Apache License 2.0. It has been modified to be self-contained (its packaging and init scripts were rewritten as manual steps).
