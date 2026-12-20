@@ -40,4 +40,4 @@ Start a new session and run `/skills` to confirm it loaded. Then type `/setting-
 
 - [Read the full skill (SKILL.md)](SKILL.md)
 - [How to set up MCPs in Claude Code](https://ryandoser.com/claude-code-mcps/) on ryandoser.com
-- The paid [Claude Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.
+- The paid [AI Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.

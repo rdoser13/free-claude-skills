@@ -41,4 +41,4 @@ Start a new session and run `/skills` to confirm it loaded. Then type `/short-fo
 
 - [Read the full skill (SKILL.md)](SKILL.md)
 - [How to use Claude Code for marketing](https://ryandoser.com/claude-code-for-marketing/) on ryandoser.com
-- The paid [Claude Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.
+- The paid [AI Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.

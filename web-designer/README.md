@@ -40,4 +40,4 @@ Start a new session and run `/skills` to confirm it loaded. Then type `/web-desi
 
 - [Read the full skill (SKILL.md)](SKILL.md)
 - [Watch me build a website with Claude in 30 minutes](https://ryandoser.com/build-a-website-with-claude/) on ryandoser.com
-- The paid [Claude Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.
+- The paid [AI Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.

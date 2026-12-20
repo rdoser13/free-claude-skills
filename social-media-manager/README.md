@@ -40,4 +40,4 @@ Start a new session and run `/skills` to confirm it loaded. Then type `/social-m
 
 - [Read the full skill (SKILL.md)](SKILL.md)
 - [How to build an AI social media manager with Claude Code](https://ryandoser.com/claude-code-social-media/) on ryandoser.com
-- The paid [Claude Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.
+- The paid [AI Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.

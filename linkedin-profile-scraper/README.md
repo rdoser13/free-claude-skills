@@ -40,4 +40,4 @@ Start a new session and run `/skills` to confirm it loaded. Then type `/linkedin
 
 - [Read the full skill (SKILL.md)](SKILL.md)
 - [How to scrape LinkedIn profiles with Claude Code](https://ryandoser.com/scrape-linkedin-profiles-claude-code/) on ryandoser.com
-- The paid [Claude Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.
+- The paid [AI Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.

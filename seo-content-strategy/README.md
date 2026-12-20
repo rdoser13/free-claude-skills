@@ -41,4 +41,5 @@ Start a new session and run `/skills` to confirm it loaded. Then type `/seo-cont
 
 - [Read the full skill (SKILL.md)](SKILL.md)
 - [SEO content strategy in 2026](https://ryandoser.com/seo-content-strategy/) on ryandoser.com
-- The paid [Claude Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.
+- More free SEO and AI search skills: [AI SEO Skills](https://github.com/rdoser13/ai-seo-skills), 12 skills for tracking AI visibility, protecting pages AI Overviews cite and catching keyword cannibalization.
+- The paid [AI Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.

@@ -154,6 +154,10 @@ Yes. MIT licensed, so you can use them commercially, modify them and ship them i
 
 Corey Haines' [marketingskills](https://github.com/coreyhaines31/marketingskills) is the biggest marketing library on my list, and Anthropic's [skills repo](https://github.com/anthropics/skills) has frontend-design and the document skills. I compared nine, with costs and setup effort for each, in my list of the [best GitHub repos for marketing](https://ryandoser.com/best-github-repos-for-marketing/). This repo sits outside that ranking because it's mine.
 
+## More free skills: AI SEO Skills
+
+For SEO and AI search specifically, my second free repo, **[AI SEO Skills](https://github.com/rdoser13/ai-seo-skills)**, has 12 skills: track whether ChatGPT, Claude, Gemini, Perplexity and Google's AI Overviews name you, check a page for AI Overview citations before you edit it, reality-check keywords against the live results, catch keyword cannibalization and diagnose Search Console drops. It installs as a Claude Code plugin or with `npx skills add rdoser13/ai-seo-skills`.
+
 ## Learn more
 
 - [How to use GitHub as a non-coder](https://ryandoser.com/how-to-use-github/)
@@ -163,11 +167,11 @@ Corey Haines' [marketingskills](https://github.com/coreyhaines31/marketingskills
 - [How to use Claude Code for marketing](https://ryandoser.com/claude-code-for-marketing/)
 - [Claude skills for SEO](https://ryandoser.com/claude-skills-for-seo/)
 
-## The full Claude Skills Stack
+## The full AI Skills Stack
 
 These sixteen are the ones I give away.
 
-The full library is **[the Claude Skills Stack](https://skills.ryandoser.com)**: 60+ skills, one-time price, lifetime updates. What is in there and deliberately not here:
+The full library is **[the AI Skills Stack](https://skills.ryandoser.com)**: 60+ skills, one-time price, lifetime updates. What is in there and deliberately not here:
 
 - **YouTube SEO Packaging**: title formulas, thumbnail text strategy, title-thumbnail pairing, first-10-second hooks, description templates, tags and timestamps. The packaging system from a 42K+ subscriber channel.
 - **YouTube Thumbnail Designer** and **Infographic Generator**: the full image pipelines

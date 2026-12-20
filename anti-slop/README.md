@@ -44,4 +44,4 @@ Start a new session and run `/skills` to confirm it loaded. Then type `/anti-slo
 - [Read the full skill (SKILL.md)](SKILL.md)
 - [How to avoid AI slop](https://ryandoser.com/avoid-ai-slop/) on ryandoser.com
 - [Free AI slop detector: paste copy, get a Slop Score out of 100 (no email needed)](https://ryandoser.com/ai-slop-detector/)
-- The paid [Claude Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.
+- The paid [AI Skills Stack](https://skills.ryandoser.com) has 60+ skills built on over a decade of marketing experience.
